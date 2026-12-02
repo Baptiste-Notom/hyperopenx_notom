@@ -5,6 +5,7 @@ SlapOS software releases of Notom. Each software release has its own folder.
 | Folder | Software release |
 | --- | --- |
 | [telegraf](telegraf/) | Telegraf with an OPC UA input and an MQTT output |
+| [beremiz-runtime](beremiz-runtime/) | Headless runtime of Beremiz (skeleton, not built yet) |
 
 ## Use a software release
 
