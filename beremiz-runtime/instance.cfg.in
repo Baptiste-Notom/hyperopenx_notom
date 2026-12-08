@@ -53,13 +53,13 @@ webport = 8009
 # and in the context of SlapOS it's a plain Python without needed modules
 # adding LIBRARY_PATH / COMPILER_PATH is needed so that gcc can find
 # needed libraries and tools inside SlapOS context
-# We need to add to PATH our own gcc compiler and inkscape as
-# Beremiz uses them
+# We need to add to PATH our own gcc compiler as Beremiz uses it
+# (no inkscape: SVGHMI is not supported by this runtime-only build)
 # OPEN62541_PATH tells Beremiz where open62541 is, as the part is no longer
 # in folder parts/open62541 (BEREMIZ_PATH/../open62541) Beremiz looks at by default
 environment =
   BEREMIZPYTHONPATH = {{ buildout['bin-directory'] }}/pythonwitheggs
-  PATH={{ gcc_location }}/bin:{{ inkscape_location }}/bin
+  PATH={{ gcc_location }}/bin
   LIBRARY_PATH={{ openssl_location }}/lib
   OPEN62541_PATH={{ open62541_location }}
   BEREMIZ_LOCAL_HOST=${instance-parameter:ipv4-random}
